@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "contentVersion":  13,
+    "contentVersion":  14,
     "updatedAt":  "2026-11-30",
     "countries":  [
                       {
@@ -81,14 +81,14 @@
                       }
                   ],
     "snapshot":  {
-                     "revision":  "c4d98e1d3a1050df89b22c1acadcbcc03e4dcef6",
-                     "baseUrl":  "https://raw.githubusercontent.com/scorparc/escooter-regeln-content/c4d98e1d3a1050df89b22c1acadcbcc03e4dcef6/versions/13",
+                     "revision":  "7f0eb9c158d98b7575bc3247c7c0f13c951a7e5e",
+                     "baseUrl":  "https://raw.githubusercontent.com/scorparc/escooter-regeln-content/7f0eb9c158d98b7575bc3247c7c0f13c951a7e5e/versions/14",
                      "hashes":  {
-                                    "countries/de.json":  "bdc33d3511e9ea58ef04e42b043887619ad6a98000ccb9b266c6df2235cabf97",
+                                    "countries/de.json":  "bee9278a66638a090595b756c2007c05ce045315e985cc8d462886cadcab9477",
                                     "countries/at.json":  "f692de126cd835be7e712a8a083c590ecf5e93383b2a649fd50ca591e7d3e4c6",
                                     "countries/ch.json":  "a0f61291076c5e214ce986e75f3b3b116969aed02b0bef4730dcefe30ea47454",
-                                    "countries/fr.json":  "f2e113b20cb0e60b22e123934dc2845c2bd86ef7f4fb9ea6fc5d2ff9fce64488",
-                                    "countries/it.json":  "5734b90ddaa3d28e49ab5b8c373f6da6d86b28e2fc8d30d50f1a8baf650e9919",
+                                    "countries/fr.json":  "5bb9c2aa09cd6b6f04a76329d8ccf7a8821a89a5e947b551d546c8cc8355269e",
+                                    "countries/it.json":  "a9b992c7707cbd6128149a987c6552b807396a683664c7ef157f8552dd34f05b",
                                     "countries/es.json":  "35871e8d305ad39418b198c760eac1f3adcfade78b1cfd0838239f13e4802c61",
                                     "countries/nl.json":  "752a41a75f0fdac3a7ec6ee950abf7f305d4e8bc47bb8082b5c3fefc9ae4c9b5",
                                     "countries/pl.json":  "a49e93d0ad07960e5597588a36464a42747aaef719cfdbaf98f2e55128592fcf",
