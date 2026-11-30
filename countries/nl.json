@@ -3,7 +3,7 @@
   "countryCode": "NL",
   "countryName": { "de": "Niederlande", "en": "Netherlands", "fr": "Pays-Bas", "it": "Paesi Bassi", "es": "Países Bajos" },
   "flagEmoji": "🇳🇱",
-  "lastUpdated": "2026-10-20",
+  "lastUpdated": "2026-11-30",
   "verified": true,
   "verifiedBy": "Marc Neumann",
   "verifiedDate": "2026-10-20",
@@ -30,11 +30,11 @@
       "status": "restricted",
       "value": { "de": "nur zugelassene Modelle (25 km/h)", "en": "approved models only (25 km/h)", "fr": "Modèles homologués seuls (25 km/h)", "it": "Solo modelli autorizzati (25 km/h)", "es": "Solo modelos autorizados (25 km/h)" },
       "details": {
-        "de": "Gewöhnliche E-Scooter (auch in DE/AT legale Modelle) haben keine niederländische Zulassung und dürfen nur auf Privatgelände gefahren werden. Zugelassen sind nur wenige Modelle (laut RDW-Liste, Stand August 2026: Yedoo Mezeq, Kickbike Luxury, Kickbike Fat Max, Kickbike Cruise, Selana Alpha sowie Pure Air6 Pro+ suspension NL), max. 25 km/h. E-Steps mit reiner Tretunterstützung (ohne Gashebel) gelten als E-Bike und sind ohne Kennzeichen erlaubt. Die RDW führt die Liste der zugelassenen Modelle.",
-        "en": "Ordinary e-scooters (including models legal in DE/AT) have no Dutch approval and may only be used on private property. Only a handful of models are approved (per the RDW list, as of August 2026: Yedoo Mezeq, Kickbike Luxury, Kickbike Fat Max, Kickbike Cruise, Selana Alpha and Pure Air6 Pro+ suspension NL), max. 25 km/h. E-scooters with pedal assistance only (no throttle) count as e-bikes and are allowed without a plate. The RDW maintains the list of approved models.",
-        "fr": "Les modèles ordinaires, même légaux en DE/AT, ne sont pas homologués aux Pays-Bas : terrain privé seulement. Liste RDW d’août 2026 : Yedoo Mezeq, Kickbike Luxury, Kickbike Fat Max, Kickbike Cruise, Selana Alpha et Pure Air6 Pro+ suspension NL, max. 25 km/h. Avec seule assistance à la poussée et sans accélérateur : assimilés aux vélos électriques, sans plaque. La RDW tient la liste.",
-        "it": "I modelli ordinari, anche legali in DE/AT, non sono autorizzati nei Paesi Bassi: solo terreno privato. Lista RDW di agosto 2026: Yedoo Mezeq, Kickbike Luxury, Kickbike Fat Max, Kickbike Cruise, Selana Alpha e Pure Air6 Pro+ suspension NL, max. 25 km/h. Solo assistenza alla spinta, senza acceleratore: e-bike senza targa. RDW tiene l’elenco.",
-        "es": "Los modelos normales, incluso legales en DE/AT, no están autorizados en Países Bajos: solo terreno privado. Lista RDW de agosto de 2026: Yedoo Mezeq, Kickbike Luxury, Kickbike Fat Max, Kickbike Cruise, Selana Alpha y Pure Air6 Pro+ suspension NL, máx. 25 km/h. Solo asistencia al impulso, sin acelerador: bicicleta eléctrica sin placa. RDW mantiene la lista."
+        "de": "Gewöhnliche E-Scooter (auch in DE/AT legale Modelle) haben keine niederländische Zulassung und dürfen nur auf Privatgelände gefahren werden. Zugelassen sind nur wenige Modelle (laut RDW-Liste, Stand November 2026: Yedoo Mezeq, Kickbike Luxury, Kickbike Fat Max, Kickbike Cruise, Selana Alpha, LEV one, Segway Ninebot MAX G3 (051601NL), Air6 Pro+ Suspension (SH32), NAVEE GT3 Pro (GT3 Pro-NL), NAVEE ST3 Pro (ST3 Pro-NL), 7EVEN First Edition (FN-S3 PRO PM)), max. 25 km/h. E-Steps mit reiner Tretunterstützung (ohne Gashebel) gelten als E-Bike und sind ohne Kennzeichen erlaubt. Die RDW führt die Liste der zugelassenen Modelle.",
+        "en": "Ordinary e-scooters (including models legal in DE/AT) have no Dutch approval and may only be used on private property. Only a handful of models are approved (per the RDW list, as of November 2026: Yedoo Mezeq, Kickbike Luxury, Kickbike Fat Max, Kickbike Cruise, Selana Alpha, LEV one, Segway Ninebot MAX G3 (051601NL), Air6 Pro+ Suspension (SH32), NAVEE GT3 Pro (GT3 Pro-NL), NAVEE ST3 Pro (ST3 Pro-NL), 7EVEN First Edition (FN-S3 PRO PM)), max. 25 km/h. E-scooters with pedal assistance only (no throttle) count as e-bikes and are allowed without a plate. The RDW maintains the list of approved models.",
+        "fr": "Les modèles ordinaires, même légaux en DE/AT, ne sont pas homologués aux Pays-Bas : terrain privé seulement. Liste RDW de novembre 2026 : Yedoo Mezeq, Kickbike Luxury, Kickbike Fat Max, Kickbike Cruise, Selana Alpha, LEV one, Segway Ninebot MAX G3 (051601NL), Air6 Pro+ Suspension (SH32), NAVEE GT3 Pro (GT3 Pro-NL), NAVEE ST3 Pro (ST3 Pro-NL), 7EVEN First Edition (FN-S3 PRO PM), max. 25 km/h. Avec seule assistance à la poussée et sans accélérateur : assimilés aux vélos électriques, sans plaque. La RDW tient la liste.",
+        "it": "I modelli ordinari, anche legali in DE/AT, non sono autorizzati nei Paesi Bassi: solo terreno privato. Lista RDW di novembre 2026: Yedoo Mezeq, Kickbike Luxury, Kickbike Fat Max, Kickbike Cruise, Selana Alpha, LEV one, Segway Ninebot MAX G3 (051601NL), Air6 Pro+ Suspension (SH32), NAVEE GT3 Pro (GT3 Pro-NL), NAVEE ST3 Pro (ST3 Pro-NL), 7EVEN First Edition (FN-S3 PRO PM), max. 25 km/h. Solo assistenza alla spinta, senza acceleratore: e-bike senza targa. RDW tiene l’elenco.",
+        "es": "Los modelos normales, incluso legales en DE/AT, no están autorizados en Países Bajos: solo terreno privado. Lista RDW de noviembre de 2026: Yedoo Mezeq, Kickbike Luxury, Kickbike Fat Max, Kickbike Cruise, Selana Alpha, LEV one, Segway Ninebot MAX G3 (051601NL), Air6 Pro+ Suspension (SH32), NAVEE GT3 Pro (GT3 Pro-NL), NAVEE ST3 Pro (ST3 Pro-NL), 7EVEN First Edition (FN-S3 PRO PM), máx. 25 km/h. Solo asistencia al impulso, sin acelerador: bicicleta eléctrica sin placa. RDW mantiene la lista."
       }
     },
     {
@@ -168,17 +168,17 @@
     {
       "title": "Rijksoverheid: Regels voor elektrische steps (e-steps)",
       "url": "https://www.rijksoverheid.nl/onderwerpen/voertuigen-op-de-weg/bijzondere-bromfiets/elektrische-step",
-      "accessed": "2026-07-03"
+      "accessed": "2026-11-30"
     },
     {
       "title": "RDW: Check of uw e-step de weg op mag (zugelassene Modelle, Kenteken)",
       "url": "https://www.rdw.nl/keuren/kenteken-aanvragen-voor-uw-bijzondere-bromfiets/e-steps",
-      "accessed": "2026-07-03"
+      "accessed": "2026-11-30"
     },
     {
       "title": "RDW: Boetebedragen verzekering en APK (Brom-/Snorfiets ohne Versicherung 480 €)",
       "url": "https://www.rdw.nl/paginas/boetebedragen",
-      "accessed": "2026-08-22"
+      "accessed": "2026-11-30"
     },
     {
       "title": "Openbaar Ministerie: Feitenboekje 2026 (Bußgeldbeträge)",
@@ -198,7 +198,7 @@
     {
       "title": "ANWB: E-step zonder kenteken – dit riskeer je (24.06.2026)",
       "url": "https://www.anwb.nl/juridisch-advies/nieuws/2026/juni/e-steps-kentekenplicht",
-      "accessed": "2026-07-03"
+      "accessed": "2026-11-30"
     },
     {
       "title": "Gemeente Amsterdam: Nota Deelvervoer 2023 (Ausschluss elektrischer Sharing-Tretroller)",
