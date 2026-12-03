@@ -3,7 +3,7 @@
   "countryCode": "ES",
   "countryName": { "de": "Spanien", "en": "Spain", "fr": "Espagne", "it": "Spagna", "es": "España" },
   "flagEmoji": "🇪🇸",
-  "lastUpdated": "2026-11-22",
+  "lastUpdated": "2026-12-03",
   "verified": true,
   "verifiedBy": "Marc Neumann",
   "verifiedDate": "2026-10-01",
@@ -29,11 +29,11 @@
       "status": "restricted",
       "value": { "de": "25 km/h", "en": "25 km/h", "fr": "25 km/h", "it": "25 km/h", "es": "25 km/h" },
       "details": {
-        "de": "Persönliche Mobilitätsfahrzeuge (VMP) dürfen bauartbedingt maximal 25 km/h fahren. Seit dem 22.01.2024 dürfen nur noch Geräte mit DGT-Zulassungszertifikat (certificado de circulación, Manual VMP 3.0) verkauft werden. Ältere Geräte ohne Zertifikat dürfen übergangsweise bis zum 22.01.2027 weiterfahren – müssen aber ebenfalls registriert und versichert sein. Danach sind nicht zertifizierte VMP vom Verkehr ausgeschlossen.",
-        "en": "Personal mobility vehicles (VMP) are limited to 25 km/h by design. Since 22 Jan 2024 only devices with a DGT circulation certificate (certificado de circulación, VMP Manual 3.0) may be sold. Older uncertified devices may keep circulating until 22 Jan 2027 as a transition – but must also be registered and insured. After that, uncertified VMPs are banned from circulating.",
-        "fr": "VMP limités par construction à 25 km/h. Depuis le 22.01.2024, seuls les appareils certifiés DGT (certificado de circulación, Manual VMP 3.0) peuvent être vendus. Les anciens non certifiés peuvent rouler jusqu’au 22.01.2027, mais doivent aussi être enregistrés et assurés. Ensuite, circulation interdite aux VMP non certifiés.",
-        "it": "VMP limitati per costruzione a 25 km/h. Dal 22.01.2024 si vendono solo mezzi con certificado de circulación DGT (Manual VMP 3.0). I precedenti non certificati possono circolare fino al 22.01.2027, ma devono essere registrati e assicurati. Poi i VMP non certificati sono esclusi dalla circolazione.",
-        "es": "Los VMP tienen una velocidad de diseño máxima de 25 km/h. Desde el 22.01.2024 solo se venden equipos con certificado de circulación DGT (Manual VMP 3.0). Los antiguos sin certificado pueden circular hasta el 22.01.2027, pero también deben registrarse y asegurarse. Después se prohíbe circular a los VMP no certificados."
+        "de": "Persönliche Mobilitätsfahrzeuge (VMP) dürfen bauartbedingt maximal 25 km/h fahren. Seit dem 22.01.2024 dürfen nur noch Geräte mit DGT-Zulassungszertifikat (certificado de circulación, Manual VMP 3.0) verkauft werden. Ältere Geräte ohne Zertifikat dürfen übergangsweise nur noch bis einschließlich 21.01.2027 fahren – müssen aber ebenfalls registriert und versichert sein. Ab dem 22.01.2027 sind nicht zertifizierte VMP vom Verkehr ausgeschlossen.",
+        "en": "Personal mobility vehicles (VMP) are limited to 25 km/h by design. Since 22 Jan 2024 only devices with a DGT circulation certificate (certificado de circulación, VMP Manual 3.0) may be sold. Older uncertified devices may circulate only up to and including 21 Jan 2027 as a transition – but must also be registered and insured. From 22 Jan 2027, uncertified VMPs are banned from circulating.",
+        "fr": "VMP limités par construction à 25 km/h. Depuis le 22.01.2024, seuls les appareils certifiés DGT (certificado de circulación, Manual VMP 3.0) peuvent être vendus. Les anciens non certifiés ne peuvent rouler que jusqu’au 21.01.2027 inclus, mais doivent aussi être enregistrés et assurés. À partir du 22.01.2027, circulation interdite aux VMP non certifiés.",
+        "it": "VMP limitati per costruzione a 25 km/h. Dal 22.01.2024 si vendono solo mezzi con certificado de circulación DGT (Manual VMP 3.0). I precedenti non certificati possono circolare solo fino al 21.01.2027 compreso, ma devono essere registrati e assicurati. Dal 22.01.2027 i VMP non certificati sono esclusi dalla circolazione.",
+        "es": "Los VMP tienen una velocidad de diseño máxima de 25 km/h. Desde el 22.01.2024 solo se venden equipos con certificado de circulación DGT (Manual VMP 3.0). Los antiguos sin certificado solo pueden circular hasta el 21.01.2027 inclusive, pero también deben registrarse y asegurarse. Desde el 22.01.2027 se prohíbe circular a los VMP no certificados."
       }
     },
     {
@@ -215,6 +215,16 @@
   ],
   "upcomingChanges": [
     {
+      "effectiveDate": "2027-01-22",
+      "summary": {
+        "de": "VMP ohne DGT-Zertifikat dürfen nicht mehr fahren.",
+        "en": "VMPs without a DGT certificate may no longer be ridden.",
+        "fr": "Les VMP sans certificat DGT ne peuvent plus circuler.",
+        "it": "I VMP senza certificato DGT non possono più circolare.",
+        "es": "Los VMP sin certificado DGT ya no pueden circular."
+      }
+    },
+    {
       "effectiveDate": "2027-10-01",
       "summary": {
         "de": "Dauerhaftes Tagfahrlicht wird für VMP vorgeschrieben (Real Decreto 518/2026).",
@@ -254,12 +264,12 @@
     {
       "title": "DGT: Vehículos de Movilidad Personal (VMP) – Zertifikat, Registrierung, Versicherung",
       "url": "https://www.dgt.es/nuestros-servicios/tu-vehiculo/vehiculos-de-movilidad-personal-vmp/",
-      "accessed": "2026-11-22"
+      "accessed": "2026-12-03"
     },
     {
       "title": "DGT: Nota de prensa – Registro de Vehículos Personales Ligeros (27.01.2026)",
       "url": "https://www.dgt.es/comunicacion/notas-de-prensa/20260127-trafico-pone-en-marcha-registro-vehiculos-personales-ligeros/",
-      "accessed": "2026-11-22"
+      "accessed": "2026-12-03"
     },
     {
       "title": "Ayuntamiento de Madrid: Patinetes eléctricos y otros vehículos de movilidad personal",

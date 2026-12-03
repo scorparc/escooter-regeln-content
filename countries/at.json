@@ -3,7 +3,7 @@
   "countryCode": "AT",
   "countryName": { "de": "Österreich", "en": "Austria", "fr": "Autriche", "it": "Austria", "es": "Austria" },
   "flagEmoji": "🇦🇹",
-  "lastUpdated": "2026-10-01",
+  "lastUpdated": "2026-12-03",
   "verified": true,
   "verifiedBy": "Marc Neumann",
   "verifiedDate": "2026-10-01",
@@ -29,11 +29,11 @@
       "status": "restricted",
       "value": { "de": "25 km/h", "en": "25 km/h", "fr": "25 km/h", "it": "25 km/h", "es": "25 km/h" },
       "details": {
-        "de": "Erlaubt sind einspurige E-Scooter ohne Sitz mit maximal 600 Watt Leistung und 25 km/h Bauartgeschwindigkeit (§ 2 Abs. 1 Z 22a StVO). Schnellere oder stärkere Geräte gelten als Kraftfahrzeug und brauchen Zulassung. Pflichtausstattung (§ 68a Abs. 5 StVO): Bremse, Klingel/Hupe, Rückstrahler (weiß vorne, rot hinten, gelb seitlich), gelbe Blinker an den Lenkerenden sowie Licht bei Dunkelheit. Die Blinker- und Klingelpflicht gilt seit 1. Mai 2026 ohne Übergangsfrist auch für bereits gekaufte Scooter (36. StVO-Novelle).",
-        "en": "Single-track e-scooters without a seat, with up to 600 watts and a design speed of 25 km/h, are allowed (Section 2(1)(22a) Road Traffic Act). Faster or more powerful vehicles count as motor vehicles and need registration. Mandatory equipment (Section 68a(5) Road Traffic Act): brake, bell/horn, reflectors (white front, red rear, yellow sides), yellow indicators at the handlebar ends, plus lights in darkness. The indicator and bell requirement has applied since 1 May 2026 with no transition period, including for scooters already owned (36th Road Traffic Act amendment).",
-        "fr": "Trottinettes à deux roues sans siège, max. 600 watts et 25 km/h par construction (§ 2 al. 1 ch. 22a StVO). Plus rapides/puissantes : véhicules à moteur soumis à immatriculation. Équipement (§ 68a al. 5 StVO) : frein, sonnette/klaxon, réflecteurs blancs devant, rouges derrière, jaunes sur côtés, clignotants jaunes aux extrémités du guidon, feux dans l’obscurité. Clignotants et sonnette obligatoires depuis le 1 mai 2026, sans délai pour le parc existant (36e réforme StVO).",
-        "it": "Consentiti monopattini a due ruote senza sedile, max. 600 watt e 25 km/h di costruzione (§ 2 co. 1 n. 22a StVO). Più veloci/potenti: veicoli a motore da immatricolare. Dotazioni (§ 68a co. 5 StVO): freno, campanello/clacson, riflettenti bianchi davanti, rossi dietro, gialli ai lati, frecce gialle alle estremità del manubrio, luci al buio. Frecce e campanello obbligatori dal 1 maggio 2026, senza transizione anche per mezzi già acquistati (36a riforma StVO).",
-        "es": "Permitidos patinetes de dos ruedas sin asiento, máx. 600 vatios y 25 km/h de diseño (§ 2 ap. 1 n.º 22a StVO). Más rápidos/potentes: vehículos de motor que requieren matrícula. Equipo (§ 68a ap. 5 StVO): freno, timbre/claxon, reflectantes blancos delante, rojos detrás, amarillos laterales, intermitentes amarillos en extremos del manillar y luces de noche. Timbre e intermitentes obligatorios desde el 1 de mayo de 2026, sin transición para los ya comprados (36.ª reforma StVO)."
+        "de": "Erlaubt sind einspurige E-Scooter ohne Sitz mit maximal 600 Watt Leistung und 25 km/h Bauartgeschwindigkeit (§ 2 Abs. 1 Z 22a StVO). Schnellere oder stärkere Geräte gelten als Kraftfahrzeug und brauchen Zulassung. Pflichtausstattung (§ 68a Abs. 5 StVO): Bremse, Klingel/Hupe, Rückstrahler (weiß vorne, rot hinten, gelb seitlich), gelbe Blinker an den Lenkerenden sowie bei Dunkelheit und schlechter Sicht Licht (weiß vorne, rot hinten). Die Blinker- und Klingelpflicht gilt seit 1. Mai 2026 ohne Übergangsfrist auch für bereits gekaufte Scooter (36. StVO-Novelle).",
+        "en": "Single-track e-scooters without a seat, with up to 600 watts and a design speed of 25 km/h, are allowed (Section 2(1)(22a) Road Traffic Act). Faster or more powerful vehicles count as motor vehicles and need registration. Mandatory equipment (Section 68a(5) Road Traffic Act): brake, bell/horn, reflectors (white front, red rear, yellow sides), yellow indicators at the handlebar ends, plus lights (white front, red rear) in darkness and poor visibility. The indicator and bell requirement has applied since 1 May 2026 with no transition period, including for scooters already owned (36th Road Traffic Act amendment).",
+        "fr": "Trottinettes à deux roues sans siège, max. 600 watts et 25 km/h par construction (§ 2 al. 1 ch. 22a StVO). Plus rapides/puissantes : véhicules à moteur soumis à immatriculation. Équipement (§ 68a al. 5 StVO) : frein, sonnette/klaxon, réflecteurs blancs devant, rouges derrière, jaunes sur côtés, clignotants jaunes aux extrémités du guidon, feux (blanc devant, rouge derrière) dans l’obscurité et par mauvaise visibilité. Clignotants et sonnette obligatoires depuis le 1 mai 2026, sans délai pour le parc existant (36e réforme StVO).",
+        "it": "Consentiti monopattini a due ruote senza sedile, max. 600 watt e 25 km/h di costruzione (§ 2 co. 1 n. 22a StVO). Più veloci/potenti: veicoli a motore da immatricolare. Dotazioni (§ 68a co. 5 StVO): freno, campanello/clacson, riflettenti bianchi davanti, rossi dietro, gialli ai lati, frecce gialle alle estremità del manubrio, luci (bianca davanti, rossa dietro) al buio e con scarsa visibilità. Frecce e campanello obbligatori dal 1 maggio 2026, senza transizione anche per mezzi già acquistati (36a riforma StVO).",
+        "es": "Permitidos patinetes de dos ruedas sin asiento, máx. 600 vatios y 25 km/h de diseño (§ 2 ap. 1 n.º 22a StVO). Más rápidos/potentes: vehículos de motor que requieren matrícula. Equipo (§ 68a ap. 5 StVO): freno, timbre/claxon, reflectantes blancos delante, rojos detrás, amarillos laterales, intermitentes amarillos en extremos del manillar y luces (blanca delante, roja detrás) de noche y con mala visibilidad. Timbre e intermitentes obligatorios desde el 1 de mayo de 2026, sin transición para los ya comprados (36.ª reforma StVO)."
       }
     },
     {
@@ -183,7 +183,7 @@
     {
       "title": "RIS: Straßenverkehrsordnung 1960 – geltende Fassung (§§ 65, 68a, 99)",
       "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011336",
-      "accessed": "2026-11-22"
+      "accessed": "2026-12-03"
     },
     {
       "title": "oesterreich.gv.at: Elektro-Scooter – Rechtliche Situation (Stand 01.05.2026)",
