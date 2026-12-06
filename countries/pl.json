@@ -3,7 +3,7 @@
   "countryCode": "PL",
   "countryName": { "de": "Polen", "en": "Poland", "fr": "Pologne", "it": "Polonia", "es": "Polonia" },
   "flagEmoji": "🇵🇱",
-  "lastUpdated": "2026-10-20",
+  "lastUpdated": "2026-12-06",
   "verified": true,
   "verifiedBy": "Marc Neumann",
   "verifiedDate": "2026-10-20",
@@ -117,10 +117,6 @@
     },
     {
       "offense": { "de": "Auf dem Gehweg schneller als Schritttempo / kein Vorrang für Fußgänger", "en": "Exceeding walking pace on the sidewalk / not yielding to pedestrians", "fr": "Dépasser l’allure du pas sur trottoir / refuser la priorité aux piétons", "it": "Superare il passo d’uomo sul marciapiede / non dare precedenza ai pedoni", "es": "Superar el paso de peatón en acera / no dar prioridad a peatones" },
-      "amount": "300 zł"
-    },
-    {
-      "offense": { "de": "Zu zweit fahren / Person, Tier oder Ladung befördern", "en": "Riding in pairs / carrying a passenger, animal or load", "fr": "Rouler à deux / transporter personne, animal ou chargement", "it": "Viaggiare in due / trasportare persone, animali o carichi", "es": "Circular dos personas / transportar persona, animal o carga" },
       "amount": "300 zł"
     },
     {

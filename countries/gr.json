@@ -9,7 +9,7 @@
     "es": "Grecia"
   },
   "flagEmoji": "🇬🇷",
-  "lastUpdated": "2026-10-21",
+  "lastUpdated": "2026-12-06",
   "verified": true,
   "verifiedBy": "Marc Neumann",
   "verifiedDate": "2026-10-21",
@@ -137,11 +137,11 @@
         "es": "Carriles bici; no aceras"
       },
       "details": {
-        "de": "Vorhandene Rad- bzw. Mopedspuren müssen genutzt werden (Gesetz 5322/2026). Gehwege sind tabu. Verbotsschilder und örtliche Abstellflächen für Leihroller beachten.",
-        "en": "Available cycle or moped lanes must be used (Law 5322/2026). Pavements are off-limits. Observe prohibition signs and local parking areas for rental scooters.",
-        "fr": "Utilise les voies cyclables ou pour cyclomoteurs présentes (loi 5322/2026). Trottoirs interdits. Respecte les panneaux d’interdiction et places de stationnement locales des locations.",
-        "it": "Usa le corsie ciclabili o per ciclomotori presenti (legge 5322/2026). Vietati marciapiedi. Rispetta divieti e aree locali di sosta dei noleggi.",
-        "es": "Usa los carriles bici o de ciclomotores existentes (ley 5322/2026). Aceras prohibidas. Respeta señales de prohibición y zonas locales de aparcamiento de alquiler."
+        "de": "Vorhandene Rad- bzw. Mopedspuren müssen genutzt werden (Gesetz 5322/2026). Auf Gehwegen nur fahren, wo es ausdrücklich erlaubt ist. Verbotsschilder und örtliche Abstellflächen für Leihroller beachten.",
+        "en": "Available cycle or moped lanes must be used (Law 5322/2026). Do not ride on pavements unless signs allow it. Observe prohibition signs and local parking areas for rental scooters.",
+        "fr": "Utilise les voies cyclables ou pour cyclomoteurs présentes (loi 5322/2026). Ne roule pas sur les trottoirs sauf signalisation contraire. Respecte les panneaux d’interdiction et places de stationnement locales des locations.",
+        "it": "Usa le corsie ciclabili o per ciclomotori presenti (legge 5322/2026). Non circolare sui marciapiedi salvo segnali contrari. Rispetta divieti e aree locali di sosta dei noleggi.",
+        "es": "Usa los carriles bici o de ciclomotores existentes (ley 5322/2026). No circules por aceras salvo que las señales lo permitan. Respeta señales de prohibición y zonas locales de aparcamiento de alquiler."
       }
     }
   ],
