@@ -3,7 +3,7 @@
   "countryCode": "DE",
   "countryName": { "de": "Deutschland", "en": "Germany", "fr": "Allemagne", "it": "Germania", "es": "Alemania" },
   "flagEmoji": "🇩🇪",
-  "lastUpdated": "2026-10-20",
+  "lastUpdated": "2026-12-23",
   "verified": true,
   "verifiedBy": "Marc Neumann",
   "verifiedDate": "2026-10-20",
@@ -115,11 +115,11 @@
       "offense": { "de": "Fahren auf dem Gehweg", "en": "Riding on the sidewalk", "fr": "Circuler sur le trottoir", "it": "Circolare sul marciapiede", "es": "Circular por la acera" },
       "amount": "15–30 €",
       "notes": {
-        "de": "Höhere Bußgelder sind beschlossen und gelten ab 1. März 2027.",
-        "en": "Higher fines have been adopted and take effect on 1 March 2027.",
-        "fr": "Des amendes plus élevées ont été adoptées et s’appliquent dès le 1 mars 2027.",
-        "it": "Sono state approvate multe più elevate, in vigore dal 1 marzo 2027.",
-        "es": "Se han aprobado multas superiores que rigen desde el 1 de marzo de 2027."
+        "de": "Ab 1. März 2027: 25 €, mit Behinderung 30 €, mit Gefährdung 35 €, mit Sachbeschädigung 40 €.",
+        "en": "From 1 March 2027: €25, with obstruction €30, with endangerment €35, with property damage €40.",
+        "fr": "Dès le 1 mars 2027 : 25 €, avec gêne 30 €, avec mise en danger 35 €, avec dégât matériel 40 €.",
+        "it": "Dal 1 marzo 2027: 25 €, con intralcio 30 €, con pericolo 35 €, con danni materiali 40 €.",
+        "es": "Desde el 1 de marzo de 2027: 25 €, con obstaculización 30 €, con peligro 35 €, con daños materiales 40 €."
       }
     },
     {
@@ -142,11 +142,11 @@
       "offense": { "de": "Zu zweit auf einem E-Scooter", "en": "Two people on one e-scooter", "fr": "Deux personnes sur une trottinette électrique", "it": "Due persone su un monopattino elettrico", "es": "Dos personas en un patinete eléctrico" },
       "amount": "10 €",
       "notes": {
-        "de": "Höhere Bußgelder sind beschlossen und gelten ab 1. März 2027.",
-        "en": "Higher fines have been adopted and take effect on 1 March 2027.",
-        "fr": "Des amendes plus élevées ont été adoptées et s’appliquent dès le 1 mars 2027.",
-        "it": "Sono state approvate multe più elevate, in vigore dal 1 marzo 2027.",
-        "es": "Se han aprobado multas superiores que rigen desde el 1 de marzo de 2027."
+        "de": "Ab 1. März 2027: 25 €.",
+        "en": "From 1 March 2027: €25.",
+        "fr": "Dès le 1 mars 2027 : 25 €.",
+        "it": "Dal 1 marzo 2027: 25 €.",
+        "es": "Desde el 1 de marzo de 2027: 25 €."
       }
     },
     {
@@ -223,15 +223,20 @@
     {
       "effectiveDate": "2027-03-01",
       "summary": {
-        "de": "Die restlichen Teile der eKFV-Novelle treten in Kraft: an den Radverkehr angeglichene Verhaltensregeln und höhere Bußgelder. (Die technischen Vorgaben aus Artikel 1 gelten bereits seit 01.04.2026.)",
-        "en": "The remaining parts of the eKFV amendment take effect: conduct rules aligned with bicycle traffic and higher fines. (The technical requirements from Article 1 have applied since 1 April 2026.)",
-        "fr": "Les dispositions restantes de la réforme eKFV entrent en vigueur : règles de conduite alignées sur les cycles et amendes plus élevées. (Les exigences techniques de l’article 1 s’appliquent déjà depuis le 01.04.2026.)",
-        "it": "Entrano in vigore le parti restanti della riforma eKFV: regole di comportamento allineate alle biciclette e multe maggiori. (I requisiti tecnici dell’articolo 1 valgono già dal 01.04.2026.)",
-        "es": "Entran en vigor las partes restantes de la reforma eKFV: normas de comportamiento equiparadas a las bicicletas y multas superiores. (Los requisitos técnicos del artículo 1 ya rigen desde el 01.04.2026.)"
+        "de": "Es gelten weitgehend die Regeln des Radverkehrs: Nebeneinanderfahren ist erlaubt, wenn der Verkehr nicht behindert wird, Grünpfeil und Schild „Radverkehr frei“ gelten auch für E-Scooter. Bußgeld für Gehweg 25–40 €, zu zweit 25 €.",
+        "en": "Bicycle rules largely apply: riding side by side is allowed if traffic is not obstructed, and the cyclists’ green arrow and “Radverkehr frei” signs also cover e-scooters. Fines: sidewalk €25–40, two people on one scooter €25.",
+        "fr": "Les règles des cycles s’appliquent largement : rouler côte à côte est permis sans gêner la circulation ; la flèche verte cyclable et le panneau « Radverkehr frei » valent aussi pour les trottinettes. Amendes : trottoir 25–40 €, à deux 25 €.",
+        "it": "Valgono in gran parte le regole delle bici: si può viaggiare affiancati senza intralciare il traffico; la freccia verde per ciclisti e il segnale «Radverkehr frei» valgono anche per i monopattini. Multe: marciapiede 25–40 €, in due 25 €.",
+        "es": "Rigen en gran parte las normas ciclistas: se permite circular en paralelo sin obstaculizar el tráfico; la flecha verde para ciclistas y la señal «Radverkehr frei» valen también para patinetes. Multas: acera 25–40 €, dos personas 25 €."
       }
     }
   ],
   "sources": [
+    {
+      "title": "BGBl. 2026 I Nr. 32: Änderung der eKFV, Bußgeldkatalog-Verordnung und StVO (Art. 2–4 ab 01.03.2027)",
+      "url": "https://www.recht.bund.de/bgbl/1/2026/32/VO.html",
+      "accessed": "2026-12-23"
+    },
     {
       "title": "Elektrokleinstfahrzeuge-Verordnung (eKFV), Volltext – gesetze-im-internet.de (zuletzt geändert 30.01.2026)",
       "url": "https://www.gesetze-im-internet.de/ekfv/BJNR075610019.html",
@@ -245,7 +250,7 @@
     {
       "title": "BMV: FAQ zur Novelle der Elektrokleinstfahrzeuge-Verordnung (verkündet 06.02.2026)",
       "url": "https://www.bmv.de/SharedDocs/DE/Artikel/StV/Strassenverkehr/elektrokleinstfahrzeuge-verordnung-faq-novelle.html",
-      "accessed": "2026-11-30"
+      "accessed": "2026-12-22"
     },
     {
       "title": "ADAC: E-Scooter – Regeln, Bußgelder plus geplante Neuregelungen",
