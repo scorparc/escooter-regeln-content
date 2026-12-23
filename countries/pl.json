@@ -3,7 +3,7 @@
   "countryCode": "PL",
   "countryName": { "de": "Polen", "en": "Poland", "fr": "Pologne", "it": "Polonia", "es": "Polonia" },
   "flagEmoji": "🇵🇱",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-23",
   "verified": true,
   "verifiedBy": "Marc Neumann",
   "verifiedDate": "2026-10-20",
@@ -88,7 +88,7 @@
     {
       "id": "alcohol",
       "status": "restricted",
-      "value": { "de": "0,2 ‰", "en": "0.2 ‰", "fr": "0,2 ‰", "it": "0,2 ‰", "es": "0,2 ‰" },
+      "value": { "de": "unter 0,2 ‰", "en": "below 0.2 ‰", "fr": "Moins de 0,2 ‰", "it": "Meno di 0,2 ‰", "es": "Menos de 0,2 ‰" },
       "details": {
         "de": "Sehr streng: 0,2–0,5 ‰ ('stan po użyciu alkoholu') ist eine Ordnungswidrigkeit nach Art. 87 § 2 Kodeks wykroczeń – Bußgeld mind. 1.000 zł. Über 0,5 ‰ ('stan nietrzeźwości', Art. 87 § 1a) drohen mind. 2.500 zł oder Arrest, meist vor Gericht, plus mögliches Fahrverbot für nicht-motorisierte Fahrzeuge (6 Monate bis 3 Jahre). Anders als beim Auto ist es keine Straftat; der Pkw-Führerschein wird dadurch i. d. R. nicht entzogen. Praktisch gilt: gar nicht trinken.",
         "en": "Very strict: 0.2–0.5 ‰ ('stan po użyciu alkoholu') is an offence under Art. 87 § 2 of the Code of Petty Offences – fine of at least 1,000 zł. Above 0.5 ‰ ('stan nietrzeźwości', Art. 87 § 1a) the minimum is 2,500 zł or detention, usually decided in court, plus a possible ban on riding non-motor vehicles (6 months to 3 years). Unlike driving a car it is not a criminal offence; your car licence is generally not revoked for it. Practically: do not drink at all.",

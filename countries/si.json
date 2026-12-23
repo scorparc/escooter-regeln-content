@@ -3,7 +3,7 @@
   "countryCode": "SI",
   "countryName": { "de": "Slowenien", "en": "Slovenia", "fr": "Slovénie", "it": "Slovenia", "es": "Eslovenia" },
   "flagEmoji": "🇸🇮",
-  "lastUpdated": "2026-10-21",
+  "lastUpdated": "2026-12-23",
   "verified": true,
   "verifiedBy": "Marc Neumann",
   "verifiedDate": "2026-10-21",
@@ -39,7 +39,7 @@
     {
       "id": "insurance",
       "status": "restricted",
-      "value": { "de": "Gewicht und Bauart prüfen", "en": "Check weight and design speed", "fr": "Vérifie poids et construction", "it": "Verifica peso e costruzione", "es": "Comprueba peso y diseño" },
+      "value": { "de": "Pflicht >25 km/h oder >25 kg/>14 km/h", "en": "Duty >25 km/h or >25 kg/>14 km/h", "fr": "Requise >25 km/h ou >25 kg/>14 km/h", "it": "Obbligo >25 km/h o >25 kg/>14 km/h", "es": "Exigido >25 km/h o >25 kg/>14 km/h" },
       "details": { "de": "Kfz-Haftpflicht greift bei Bauart über 25 km/h oder mehr als 25 kg und über 14 km/h. Bis 25 kg und 25 km/h fällt ein üblicher Roller nicht darunter. Eine Police legalisiert kein nicht straßenzulässiges Gerät; private Haftpflichtdeckung prüfen.", "en": "Motor liability cover applies above 25 km/h design speed, or above 25 kg and 14 km/h. An ordinary scooter up to 25 kg and 25 km/h falls outside this rule. Insurance does not legalise a device unfit for road use; check private liability cover.", "fr": "RC automobile si construction supérieure à 25 km/h ou poids supérieur à 25 kg avec plus de 14 km/h. Une trottinette ordinaire jusqu’à 25 kg et 25 km/h n’entre pas dans cette règle. Une police ne légalise pas un appareil interdit sur route ; vérifie ta RC privée.", "it": "RC auto oltre 25 km/h di costruzione oppure oltre 25 kg e oltre 14 km/h. Un monopattino ordinario fino a 25 kg e 25 km/h non vi rientra. Una polizza non legalizza un mezzo non ammesso su strada; verifica la RC privata.", "es": "RC de vehículos si supera 25 km/h de diseño o pesa más de 25 kg y supera 14 km/h. Un patinete normal hasta 25 kg y 25 km/h queda fuera de esa norma. Una póliza no legaliza un equipo no apto para vía pública; comprueba RC privada." }
     },
     {

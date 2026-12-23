@@ -9,7 +9,7 @@
     "es": "Chequia"
   },
   "flagEmoji": "🇨🇿",
-  "lastUpdated": "2026-10-21",
+  "lastUpdated": "2026-12-23",
   "verified": true,
   "verifiedBy": "Marc Neumann",
   "verifiedDate": "2026-10-21",
@@ -87,13 +87,7 @@
     {
       "id": "insurance",
       "status": "restricted",
-      "value": {
-        "de": ">25 km/h oder >25 kg und >14 km/h",
-        "en": ">25 km/h or >25 kg and >14 km/h",
-        "fr": ">25 km/h ou >25 kg et >14 km/h",
-        "it": ">25 km/h o >25 kg e >14 km/h",
-        "es": ">25 km/h o >25 kg y >14 km/h"
-      },
+      "value": { "de": "Pflicht >25 km/h oder >25 kg/>14 km/h", "en": "Duty >25 km/h or >25 kg/>14 km/h", "fr": "Requise >25 km/h ou >25 kg/>14 km/h", "it": "Obbligo >25 km/h o >25 kg/>14 km/h", "es": "Exigido >25 km/h o >25 kg/>14 km/h" },
       "details": {
         "de": "Pflichtversicherung für ausschließlich motorgetriebene Fahrzeuge, deren Bauartgeschwindigkeit über 25 km/h liegt, oder über 14 km/h bei Betriebsmasse über 25 kg. Auch ohne Zulassungspflicht kann Versicherung nötig sein. Eine Police legalisiert keine unzulässige Bauart. Gewicht und Geschwindigkeit des konkreten Miet-/Privatrollers prüfen.",
         "en": "Compulsory cover applies to exclusively motor-driven vehicles with a design speed above 25 km/h, or above 14 km/h with an operating mass above 25 kg. Cover may be required even without registration. Insurance does not legalise a non-compliant design. Check the weight and speed of the actual private/rental scooter.",

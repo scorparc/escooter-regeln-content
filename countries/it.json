@@ -3,7 +3,7 @@
   "countryCode": "IT",
   "countryName": { "de": "Italien", "en": "Italy", "fr": "Italie", "it": "Italia", "es": "Italia" },
   "flagEmoji": "🇮🇹",
-  "lastUpdated": "2026-10-20",
+  "lastUpdated": "2026-12-23",
   "verified": true,
   "verifiedBy": "Marc Neumann",
   "verifiedDate": "2026-10-20",
@@ -18,7 +18,7 @@
   "facts": {
     "helmet": { "rule": "all" },
     "minAge": 14,
-    "alcoholPermille": 0.5,
+    "alcoholPermille": 0.5, "alcoholPermilleNovice": 0.0,
     "insurance": "plate",
     "privateUse": "allowed",
     "maxSpeedKmh": 20
@@ -87,7 +87,7 @@
     {
       "id": "alcohol",
       "status": "restricted",
-      "value": { "de": "0,5 ‰", "en": "0.5 ‰", "fr": "0,5 ‰", "it": "0,5 ‰", "es": "0,5 ‰" },
+      "value": { "de": "0,5 ‰ (0,0 ‰ unter 21/Fahranfänger)", "en": "0.5 ‰ (0.0 ‰ under 21/novices)", "fr": "0,5 ‰ (0,0 ‰ avant 21 ans/novices)", "it": "0,5 ‰ (0,0 ‰ sotto i 21/neopatentati)", "es": "0,5 ‰ (0,0 ‰ menores de 21/noveles)" },
       "details": {
         "de": "Es gilt die allgemeine Grenze von 0,5 g/l (0,0 für Fahranfänger und unter 21). Verstöße werden wie bei Kfz geahndet.",
         "en": "The general limit of 0.5 g/l applies (0.0 for novice drivers and under-21s). Violations are penalised as for motor vehicles.",
@@ -198,6 +198,11 @@
   ],
   "upcomingChanges": [],
   "sources": [
+    {
+      "title": "ACI: Codice della strada, art. 186-bis (0,0 unter 21 und in den ersten drei Jahren der Klasse B)",
+      "url": "https://aci.gov.it/codice-della-strada/art-186-bis/",
+      "accessed": "2026-12-23"
+    },
     {
       "title": "Gazzetta Ufficiale: Legge 25 novembre 2024, n. 177 (Riforma Codice della Strada, Volltext)",
       "url": "https://www.gazzettaufficiale.it/eli/id/2024/11/29/24G00199/SG",

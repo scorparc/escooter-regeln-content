@@ -9,7 +9,7 @@
     "es": "Portugal"
   },
   "flagEmoji": "🇵🇹",
-  "lastUpdated": "2026-10-20",
+  "lastUpdated": "2026-12-23",
   "verified": true,
   "verifiedBy": "Marc Neumann",
   "verifiedDate": "2026-10-20",
@@ -123,13 +123,7 @@
     {
       "id": "alcohol",
       "status": "restricted",
-      "value": {
-        "de": "Unter 0,5 ‰",
-        "en": "Below 0.5 ‰",
-        "fr": "Moins de 0,5 ‰",
-        "it": "Meno di 0,5 ‰",
-        "es": "Menos de 0,5 ‰"
-      },
+      "value": { "de": "Unter 0,5 ‰; für manche weniger", "en": "Below 0.5 ‰; lower for some groups", "fr": "Moins de 0,5 ‰ ; parfois moins", "it": "Meno di 0,5 ‰; per alcuni meno", "es": "Menos de 0,5 ‰; a veces menos" },
       "details": {
         "de": "Art. 81 verbietet Fahren unter Alkoholeinfluss; der allgemeine Tatbestand beginnt bei 0,5 g/l Blutalkohol. Niedrigere Grenzen gelten für dort genannte Sondergruppen. Keine Erlaubnis, trotz Beeinträchtigung zu fahren; am sichersten alkoholfrei.",
         "en": "Article 81 prohibits riding under the influence; the general threshold starts at 0.5 g/l blood alcohol. Lower limits apply to the special groups listed there. This is not permission to ride while impaired; the safest choice is no alcohol.",

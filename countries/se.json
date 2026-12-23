@@ -3,7 +3,7 @@
   "countryCode": "SE",
   "countryName": { "de": "Schweden", "en": "Sweden", "fr": "Suède", "it": "Svezia", "es": "Suecia" },
   "flagEmoji": "🇸🇪",
-  "lastUpdated": "2026-10-21",
+  "lastUpdated": "2026-12-23",
   "verified": true,
   "verifiedBy": "Marc Neumann",
   "verifiedDate": "2026-10-21",
@@ -39,7 +39,7 @@
     {
       "id": "insurance",
       "status": "restricted",
-      "value": { "de": "Gewicht und Bauart prüfen", "en": "Check weight and design speed", "fr": "Vérifie poids et construction", "it": "Verifica peso e costruzione", "es": "Comprueba peso y diseño" },
+      "value": { "de": "Pflicht >20 km/h oder >25 kg/>14 km/h", "en": "Duty >20 km/h or >25 kg/>14 km/h", "fr": "Requise >20 km/h ou >25 kg/>14 km/h", "it": "Obbligo >20 km/h o >25 kg/>14 km/h", "es": "Exigido >20 km/h o >25 kg/>14 km/h" },
       "details": { "de": "Pflicht bei mehr als 20 km/h oder bei mehr als 25 kg und mehr als 14 km/h. Versicherungsnachweis mitführen; eine Police macht einen nicht straßenzulässigen Roller nicht legal.", "en": "Required above 20 km/h, or above 25 kg combined with more than 14 km/h. Carry proof; insurance does not make a non-compliant scooter road-legal.", "fr": "Obligatoire au-delà de 20 km/h ou de 25 kg avec plus de 14 km/h. Emporte le justificatif ; une assurance ne rend pas légale une trottinette non autorisée sur route.", "it": "Obbligatoria oltre 20 km/h oppure oltre 25 kg e oltre 14 km/h. Porta la prova della copertura; una polizza non rende legale un monopattino non ammesso su strada.", "es": "Obligatorio si supera 20 km/h o si pesa más de 25 kg y supera 14 km/h. Lleva el justificante; una póliza no legaliza un patinete no autorizado en carretera." }
     },
     {

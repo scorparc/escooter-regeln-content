@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "contentVersion":  17,
+    "contentVersion":  18,
     "updatedAt":  "2026-12-23",
     "countries":  [
                       {
@@ -81,28 +81,28 @@
                       }
                   ],
     "snapshot":  {
-                     "revision":  "c35fbb635c73557e34be7d58d54335ae8d617e17",
-                     "baseUrl":  "https://raw.githubusercontent.com/scorparc/escooter-regeln-content/c35fbb635c73557e34be7d58d54335ae8d617e17/versions/17",
+                     "revision":  "d17f123eb8d7346328bac33ddd7224254e44eac3",
+                     "baseUrl":  "https://raw.githubusercontent.com/scorparc/escooter-regeln-content/d17f123eb8d7346328bac33ddd7224254e44eac3/versions/18",
                      "hashes":  {
-                                    "countries/de.json":  "338f6d9a56483dd7e22f7f50894a57721667f2a039034a647af0fdfb9f6e21e4",
-                                    "countries/at.json":  "d5888e69a9071cbcd6c9116dea048784dcd44187f84a458cc7be36607613e4d2",
+                                    "countries/de.json":  "0fd0d8eee986d2792f6c926433b480a402559eb8e0453b7a2697c63136cbda45",
+                                    "countries/at.json":  "3c93f29f5c7a98a1177626d2277c7932dcd0375138e930cd637b46186b89b964",
                                     "countries/ch.json":  "a0f61291076c5e214ce986e75f3b3b116969aed02b0bef4730dcefe30ea47454",
-                                    "countries/fr.json":  "c29f80ed118715a8b2f6e26594569a3bb408c0245a158094555422a8fb62b011",
-                                    "countries/it.json":  "a9b992c7707cbd6128149a987c6552b807396a683664c7ef157f8552dd34f05b",
-                                    "countries/es.json":  "73786d2026ff17c9e42a0e5e8f3a572ca8d896dcffee7199dac756a77df55bfb",
+                                    "countries/fr.json":  "9e0ef8ce424781968dda800e93bd0ae4673bb111e8ccd7082b1d0496acdbea77",
+                                    "countries/it.json":  "1cef64a96863d38e003abf81b754431e1d835b9b249d1e3ca77bc5b9c6d9f4ad",
+                                    "countries/es.json":  "4582dc97da96b4041d595a5cbb1f42b3f9c11ae13e0f94f5eec9c245717c902b",
                                     "countries/nl.json":  "752a41a75f0fdac3a7ec6ee950abf7f305d4e8bc47bb8082b5c3fefc9ae4c9b5",
-                                    "countries/pl.json":  "a0ebfd630fde3a50971b9e10ec6018d48ea47b19718bb45cbb8dcd47bb68b86d",
-                                    "countries/pt.json":  "21aae543c32de0a6d070db53774ded329e859a9420677643199b4865747ce28c",
+                                    "countries/pl.json":  "46cb73eb00b6d71ae1ecda83ff76145005a7b3a7e91be74bdc9155ad229fc06a",
+                                    "countries/pt.json":  "72bb5d73d176d78d13fa539668e86732cd6d0c433b33ad4425c96f4a2c940993",
                                     "countries/be.json":  "847743aeff9102dbb974c32e8531e70eae2393794b0aa4d60b6e19558a30f757",
-                                    "countries/cz.json":  "0d5acae8ff6a0c15deec847a59e3007c56e36ebd398aa8c80dafa48823dc12f9",
-                                    "countries/gr.json":  "b260ce0b42bc781cfa902d2f7630368dd77061cfe60cfbde72602109fc8bcb9a",
+                                    "countries/cz.json":  "236d1f74c3d95ab7a10089e9a1c64c48815dacc28d74429d254287397f242339",
+                                    "countries/gr.json":  "2caf923571db6e26f2171cc7326a17ffebefb24e4893eb1753c169bdbe2533fc",
                                     "countries/hr.json":  "22cc9551edb8cbc45e91b4ab42c235512917d746838a27681ce756852fd91e33",
                                     "countries/dk.json":  "51f8e9f0a270b522f6f508ed1e840f6169440f09f42eb9a54b337982e9f86495",
-                                    "countries/se.json":  "fd7a2df530703fa136d0149643ad5abb7fefcba4e879cc702345dd3ed87baf61",
+                                    "countries/se.json":  "c804eb14b09f233ead90d0725cf2694691c8a41564ad805ac02e1c306f53affa",
                                     "countries/no.json":  "4296057674d878bd8567ce626cdda43028a1032df50aa03163a25284d3e2b577",
                                     "countries/ie.json":  "dc9186c76604778fb806486af10a8c0d72e9ddd579b24c139142558810cfbb45",
                                     "countries/gb.json":  "527cecced9ab3f4c3d7d3102f6454f7a0dcd94ccfb04ae88222fe0be2882a4f5",
-                                    "countries/si.json":  "fd9343bff38e1d6299e1078241775f31094726754e6872f963734b992f4ca4fc"
+                                    "countries/si.json":  "f10d1b916b7d62d139126f8b843a9d8eba551cf8fce8526b7fbc37e579e5b07e"
                                 }
                  }
 }

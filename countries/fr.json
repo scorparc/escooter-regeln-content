@@ -3,7 +3,7 @@
   "countryCode": "FR",
   "countryName": { "de": "Frankreich", "en": "France", "fr": "France", "it": "Francia", "es": "Francia" },
   "flagEmoji": "🇫🇷",
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-23",
   "verified": true,
   "verifiedBy": "Marc Neumann",
   "verifiedDate": "2026-10-20",
@@ -18,7 +18,7 @@
   "facts": {
     "helmet": { "rule": "conditional" },
     "minAge": 14,
-    "alcoholPermille": 0.5,
+    "alcoholPermille": 0.5, "alcoholPermilleNovice": 0.2,
     "insurance": "liability",
     "privateUse": "allowed",
     "maxSpeedKmh": 25
@@ -63,7 +63,7 @@
     {
       "id": "insurance",
       "status": "restricted",
-      "value": { "de": "Haftpflicht Pflicht", "en": "liability insurance required", "fr": "Responsabilité civile obligatoire", "it": "Responsabilità civile obbligatoria", "es": "Responsabilidad civil obligatoria" },
+      "value": { "de": "Haftpflicht ist Pflicht", "en": "Liability insurance required", "fr": "Responsabilité civile obligatoire", "it": "Responsabilità civile obbligatoria", "es": "Responsabilidad civil obligatoria" },
       "details": {
         "de": "Eine Kfz-Haftpflichtversicherung (responsabilité civile) ist gesetzlich vorgeschrieben – auch für Touristen mit eigenem Scooter. Deckung der eigenen Versicherung vorab klären.",
         "en": "Motor liability insurance (responsabilité civile) is legally required – including for tourists with their own scooter. Check your coverage in advance.",
@@ -87,7 +87,7 @@
     {
       "id": "alcohol",
       "status": "restricted",
-      "value": { "de": "0,5 ‰", "en": "0.5 ‰", "fr": "0,5 ‰", "it": "0,5 ‰", "es": "0,5 ‰" },
+      "value": { "de": "0,5 ‰ (0,2 ‰ mit Probeführerschein)", "en": "0.5 ‰ (0.2 ‰ on probationary licence)", "fr": "0,5 ‰ (0,2 ‰ en permis probatoire)", "it": "0,5 ‰ (0,2 ‰ con patente provvisoria)", "es": "0,5 ‰ (0,2 ‰ con permiso provisional)" },
       "details": {
         "de": "E-Scooter gelten als Kraftfahrzeuge, daher gelten die allgemeinen Alkoholgrenzen: 0,5 g/l Blut. Zwischen 0,5 und 0,8 g/l droht ein Bußgeld von 135 €, ab 0,8 g/l eine Straftat mit deutlich höheren Strafen. Für Inhaber eines Führerscheins auf Probe gilt die 0,2-g/l-Grenze.",
         "en": "E-scooters count as motor vehicles, so the general alcohol limits apply: 0.5 g/l blood. Between 0.5 and 0.8 g/l the fine is €135; from 0.8 g/l it is a criminal offence with much heavier penalties. Holders of a probationary driving licence are subject to the 0.2 g/l limit.",
@@ -193,6 +193,11 @@
     }
   ],
   "sources": [
+    {
+      "title": "Service Public: taux d’alcool maximum autorisé pour conduire (permis probatoire: 0,2 g/l)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2881",
+      "accessed": "2026-12-23"
+    },
     {
       "title": "Service-Public.gouv.fr: Trottinette électrique – règles (F308)",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F308",

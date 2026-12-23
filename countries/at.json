@@ -3,7 +3,7 @@
   "countryCode": "AT",
   "countryName": { "de": "Österreich", "en": "Austria", "fr": "Autriche", "it": "Austria", "es": "Austria" },
   "flagEmoji": "🇦🇹",
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-23",
   "verified": true,
   "verifiedBy": "Marc Neumann",
   "verifiedDate": "2026-10-01",
@@ -39,7 +39,7 @@
     {
       "id": "min_age",
       "status": "restricted",
-      "value": { "de": "ab 12 Jahren", "en": "12 years and older", "fr": "Dès 12 ans", "it": "Dai 12 anni", "es": "Desde los 12 años" },
+      "value": { "de": "ab 12; jünger mit Aufsicht/Ausweis", "en": "12+; younger if supervised/with permit", "fr": "Dès 12 ; avant : surveillance/permis", "it": "Dai 12; prima con adulto/patentino", "es": "Desde 12; antes con supervisión/carné" },
       "details": {
         "de": "Selbständig fahren ab 12 Jahren. Ausnahme: Kinder mit Radfahrausweis (§ 65 StVO, erhältlich ab 10 Jahren bzw. ab vollendetem 9. Lebensjahr bei Besuch der 4. Schulstufe) dürfen schon früher allein fahren. Ohne Ausweis dürfen Kinder unter 12 auf Straßen mit öffentlichem Verkehr nur unter Aufsicht einer mindestens 16-jährigen Person fahren (§ 68a Abs. 4 StVO). Eine Wohnstraßen-Ausnahme von der Aufsichtspflicht sieht das seit 1. Mai 2026 geltende Recht nicht mehr vor.",
         "en": "Riding alone is allowed from age 12. Exception: children holding a cycling licence (Section 65 Road Traffic Act, available from age 10, or from age 9 if attending 4th grade) may ride alone earlier. Without it, children under 12 may only ride on public roads under the supervision of a person aged at least 16 (Section 68a(4) Road Traffic Act). The law in force since 1 May 2026 no longer provides a residential-street (Wohnstrasse) exemption from the supervision requirement.",

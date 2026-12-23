@@ -3,7 +3,7 @@
   "countryCode": "ES",
   "countryName": { "de": "Spanien", "en": "Spain", "fr": "Espagne", "it": "Spagna", "es": "España" },
   "flagEmoji": "🇪🇸",
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-23",
   "verified": true,
   "verifiedBy": "Marc Neumann",
   "verifiedDate": "2026-10-01",
@@ -18,7 +18,7 @@
   "facts": {
     "helmet": { "rule": "all" },
     "minAge": 15,
-    "alcoholPermille": 0.5,
+    "alcoholPermille": 0.5, "alcoholPermilleNovice": 0.3, "alcoholPermilleMinor": 0.0,
     "insurance": "plate",
     "privateUse": "allowed",
     "maxSpeedKmh": 25
@@ -51,7 +51,7 @@
     {
       "id": "helmet",
       "status": "restricted",
-      "value": { "de": "Pflicht", "en": "mandatory", "fr": "Obligatoire", "it": "Obbligatorio", "es": "Obligatorio" },
+      "value": { "de": "Pflicht für alle", "en": "mandatory for everyone", "fr": "Obligatoire pour tous", "it": "Obbligatorio per tutti", "es": "Obligatorio para todos" },
       "details": {
         "de": "Ein homologierter/zertifizierter Helm ist landesweit Pflicht (Real Decreto 518/2026); Verstoß: 200 €. In Barcelona galt bereits seit Februar 2025 eine kommunale Helmpflicht (Bußgeld 100 €). Empfehlung: immer Helm tragen.",
         "en": "A homologated/certified helmet is mandatory nationwide (Royal Decree 518/2026); violation: €200. Barcelona already had a municipal helmet requirement from February 2025 (fine €100). Recommendation: always wear one.",
@@ -87,13 +87,13 @@
     {
       "id": "alcohol",
       "status": "restricted",
-      "value": { "de": "0,5 g/l", "en": "0.5 g/l", "fr": "0,5 g/l", "it": "0,5 g/l", "es": "0,5 g/l" },
+      "value": { "de": "0,5 g/l (unter 18: 0,0; Neulinge: 0,3)", "en": "0.5 g/l (under 18: 0.0; novices: 0.3)", "fr": "0,5 g/l (mineurs : 0,0 ; novices : 0,3)", "it": "0,5 g/l (minori: 0,0; neopatentati: 0,3)", "es": "0,5 g/l (menores: 0,0; noveles: 0,3)" },
       "details": {
-        "de": "Grenze 0,5 g/l Blut (0,25 mg/l Atem) wie für andere Fahrzeugführer (Art. 20 Reglamento General de Circulación). Die 0,3-g/l-Grenze für Fahranfänger knüpft an den Führerschein an und betrifft E-Scooter-Fahrer ohne Führerschein nicht. Bußgeld 500 €, 1.000 € bei mehr als dem Doppelten des Grenzwerts oder im Wiederholungsfall (Art. 80 Ley de Tráfico). Auch Drogentests werden durchgeführt.",
-        "en": "Limit 0.5 g/l blood (0.25 mg/l breath), as for other drivers (Art. 20 General Traffic Regulation). The 0.3 g/l novice limit is tied to a driving licence and does not apply to e-scooter riders without one. Fine €500, €1,000 above twice the limit or for repeat offences (Art. 80 Traffic Act). Drug tests are also carried out.",
-        "fr": "Limite 0,5 g/l de sang (0,25 mg/l d’air expiré), comme pour les autres conducteurs (art. 20 Reglamento General de Circulación). La limite de 0,3 g/l des débutants dépend du permis et ne vise pas les usagers sans permis. Amende de 500 €, 1.000 € au-delà du double de la limite ou en récidive (art. 80 Ley de Tráfico). Des contrôles de drogues sont aussi effectués.",
-        "it": "Limite 0,5 g/l nel sangue (0,25 mg/l nell’aria espirata), come per gli altri conducenti (art. 20 Reglamento General de Circulación). Il limite di 0,3 g/l per neopatentati dipende dalla patente e non riguarda chi guida il monopattino senza patente. Multa di 500 €, 1.000 € oltre il doppio del limite o in caso di recidiva (art. 80 Ley de Tráfico). Sono effettuati anche test antidroga.",
-        "es": "Límite de 0,5 g/l en sangre (0,25 mg/l en aire), como para otros conductores (art. 20 Reglamento General de Circulación). El límite de 0,3 g/l para noveles depende del permiso y no afecta a quien conduce un patinete sin permiso. Multa de 500 €; 1.000 € si se supera el doble de la tasa o hay reincidencia (art. 80 Ley de Tráfico). También se realizan controles de drogas."
+        "de": "Grenze 0,5 g/l Blut (0,25 mg/l Atem) wie für andere Fahrzeugführer (Art. 20 Reglamento General de Circulación). Unter 18 gilt 0,0 g/l (Art. 14 Ley de Tráfico). In den ersten zwei Jahren nach Erwerb des Führerscheins gelten 0,3 g/l; wer keinen Führerschein hat, ist davon nicht betroffen. Bußgeld 500 €, 1.000 € bei mehr als dem Doppelten des Grenzwerts oder im Wiederholungsfall (Art. 80 Ley de Tráfico). Auch Drogentests werden durchgeführt.",
+        "en": "Limit 0.5 g/l blood (0.25 mg/l breath), as for other drivers (Art. 20 General Traffic Regulation). Under 18 the limit is 0.0 g/l (Art. 14 Traffic Act). In the first two years after obtaining a driving licence it is 0.3 g/l; riders without a licence are not affected by this. Fine €500, €1,000 above twice the limit or for repeat offences (Art. 80 Traffic Act). Drug tests are also carried out.",
+        "fr": "Limite 0,5 g/l de sang (0,25 mg/l d’air expiré), comme pour les autres conducteurs (art. 20 Reglamento General de Circulación). Avant 18 ans, la limite est de 0,0 g/l (art. 14 Ley de Tráfico). Les deux premières années après l’obtention du permis, elle est de 0,3 g/l ; elle ne vise pas les usagers sans permis. Amende de 500 €, 1.000 € au-delà du double de la limite ou en récidive (art. 80 Ley de Tráfico). Des contrôles de drogues sont aussi effectués.",
+        "it": "Limite 0,5 g/l nel sangue (0,25 mg/l nell’aria espirata), come per gli altri conducenti (art. 20 Reglamento General de Circulación). Sotto i 18 anni il limite è 0,0 g/l (art. 14 Ley de Tráfico). Nei primi due anni dalla patente è 0,3 g/l; chi non ha la patente non è interessato da questo limite. Multa di 500 €, 1.000 € oltre il doppio del limite o in caso di recidiva (art. 80 Ley de Tráfico). Sono effettuati anche test antidroga.",
+        "es": "Límite de 0,5 g/l en sangre (0,25 mg/l en aire), como para otros conductores (art. 20 Reglamento General de Circulación). Los menores de 18 años tienen un límite de 0,0 g/l (art. 14 Ley de Tráfico). Durante los dos primeros años de permiso el límite es de 0,3 g/l; no afecta a quien no tiene permiso. Multa de 500 €; 1.000 € si se supera el doble de la tasa o hay reincidencia (art. 80 Ley de Tráfico). También se realizan controles de drogas."
       }
     },
     {
@@ -284,12 +284,12 @@
     {
       "title": "BOE: Real Decreto Legislativo 6/2015 – Ley de Tráfico (Art. 76, 77, 80 Bußgelder)",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
-      "accessed": "2026-11-22"
+      "accessed": "2026-12-23"
     },
     {
       "title": "BOE: Reglamento General de Circulación (Art. 20 Alkohol, Art. 38, 118, 155)",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
-      "accessed": "2026-11-22"
+      "accessed": "2026-12-23"
     },
     {
       "title": "BOE: Real Decreto Legislativo 8/2004 (Art. 3.1.c Sanktion fehlende Versicherung)",

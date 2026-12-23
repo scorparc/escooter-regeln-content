@@ -9,7 +9,7 @@
     "es": "Grecia"
   },
   "flagEmoji": "🇬🇷",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-23",
   "verified": true,
   "verifiedBy": "Marc Neumann",
   "verifiedDate": "2026-10-21",
@@ -69,13 +69,7 @@
     {
       "id": "helmet",
       "status": "restricted",
-      "value": {
-        "de": "Pflicht",
-        "en": "Mandatory",
-        "fr": "Obligatoire",
-        "it": "Obbligatorio",
-        "es": "Obligatorio"
-      },
+      "value": { "de": "Pflicht für alle", "en": "Mandatory for everyone", "fr": "Obligatoire pour tous", "it": "Obbligatorio per tutti", "es": "Obligatorio para todos" },
       "details": {
         "de": "Ein zugelassener, korrekt geschlossener Helm ist für gewöhnliche EPHO Pflicht. Aktuelle Polizeimitteilungen bestätigen die Durchsetzung. Sonderregeln für Behinderten-Mobilitätshilfen sind nicht auf normale Privat- oder Mietroller übertragbar.",
         "en": "An approved, properly fastened helmet is mandatory for ordinary EPHO. Current police notices confirm enforcement. Exemptions for disability mobility aids do not transfer to ordinary private or rental scooters.",
