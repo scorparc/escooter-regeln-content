@@ -1,7 +1,7 @@
 {
     "schemaVersion":  1,
-    "contentVersion":  18,
-    "updatedAt":  "2026-12-23",
+    "contentVersion":  19,
+    "updatedAt":  "2026-12-25",
     "countries":  [
                       {
                           "code":  "DE",
@@ -81,15 +81,15 @@
                       }
                   ],
     "snapshot":  {
-                     "revision":  "d17f123eb8d7346328bac33ddd7224254e44eac3",
-                     "baseUrl":  "https://raw.githubusercontent.com/scorparc/escooter-regeln-content/d17f123eb8d7346328bac33ddd7224254e44eac3/versions/18",
+                     "revision":  "39c54d9ff61431c7f2af4eedc6268a3250f02cb8",
+                     "baseUrl":  "https://raw.githubusercontent.com/scorparc/escooter-regeln-content/39c54d9ff61431c7f2af4eedc6268a3250f02cb8/versions/19",
                      "hashes":  {
-                                    "countries/de.json":  "0fd0d8eee986d2792f6c926433b480a402559eb8e0453b7a2697c63136cbda45",
+                                    "countries/de.json":  "a6c4b656bf12f5d1e78d5c424f22fe2f4095927e9d17aa2e7e0a6da82f6e4427",
                                     "countries/at.json":  "3c93f29f5c7a98a1177626d2277c7932dcd0375138e930cd637b46186b89b964",
                                     "countries/ch.json":  "a0f61291076c5e214ce986e75f3b3b116969aed02b0bef4730dcefe30ea47454",
-                                    "countries/fr.json":  "9e0ef8ce424781968dda800e93bd0ae4673bb111e8ccd7082b1d0496acdbea77",
+                                    "countries/fr.json":  "8b00bfa342f38e9a58dfc41970f16a3d393014ce966136ad3b950ef1c81ffb02",
                                     "countries/it.json":  "1cef64a96863d38e003abf81b754431e1d835b9b249d1e3ca77bc5b9c6d9f4ad",
-                                    "countries/es.json":  "4582dc97da96b4041d595a5cbb1f42b3f9c11ae13e0f94f5eec9c245717c902b",
+                                    "countries/es.json":  "2fafd4ce3bbddca53d954e652ef7adf3aad038fad33e4a029387ab7380128a25",
                                     "countries/nl.json":  "752a41a75f0fdac3a7ec6ee950abf7f305d4e8bc47bb8082b5c3fefc9ae4c9b5",
                                     "countries/pl.json":  "46cb73eb00b6d71ae1ecda83ff76145005a7b3a7e91be74bdc9155ad229fc06a",
                                     "countries/pt.json":  "72bb5d73d176d78d13fa539668e86732cd6d0c433b33ad4425c96f4a2c940993",

@@ -3,7 +3,7 @@
   "countryCode": "FR",
   "countryName": { "de": "Frankreich", "en": "France", "fr": "France", "it": "Francia", "es": "Francia" },
   "flagEmoji": "🇫🇷",
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-25",
   "verified": true,
   "verifiedBy": "Marc Neumann",
   "verifiedDate": "2026-10-20",
@@ -29,11 +29,11 @@
       "status": "restricted",
       "value": { "de": "25 km/h", "en": "25 km/h", "fr": "25 km/h", "it": "25 km/h", "es": "25 km/h" },
       "details": {
-        "de": "Maximal 25 km/h Bauartgeschwindigkeit. Fahren mit einem entdrosselten Scooter über 25 km/h kostet 1.500 € (Ordnungswidrigkeit der 5. Klasse).",
-        "en": "Maximum design speed 25 km/h. Riding a derestricted scooter capable of more than 25 km/h costs €1,500 (5th-class offence).",
-        "fr": "Vitesse maximale par construction de 25 km/h. Rouler avec une trottinette débridée dépassant 25 km/h coûte 1.500 € (contravention de 5e classe).",
-        "it": "Velocità massima di costruzione di 25 km/h. Guidare un monopattino sbloccato oltre 25 km/h costa 1.500 € (illecito di 5a classe).",
-        "es": "Velocidad máxima de diseño de 25 km/h. Circular con un patinete deslimitado que supere 25 km/h cuesta 1.500 € (infracción de 5.ª clase)."
+        "de": "Maximal 25 km/h Bauartgeschwindigkeit. Fahren mit einem Scooter, der auf über 25 km/h entdrosselt ist, kostet bis zu 1.500 € (Ordnungswidrigkeit der 5. Klasse).",
+        "en": "Maximum design speed 25 km/h. Riding a derestricted scooter capable of more than 25 km/h costs up to €1,500 (5th-class offence).",
+        "fr": "Vitesse maximale par construction de 25 km/h. Rouler avec une trottinette débridée dépassant 25 km/h coûte jusqu’à 1.500 € (contravention de 5e classe).",
+        "it": "Velocità massima di costruzione di 25 km/h. Guidare un monopattino sbloccato oltre 25 km/h costa fino a 1.500 € (illecito di 5a classe).",
+        "es": "Velocidad máxima de diseño de 25 km/h. Circular con un patinete deslimitado que supere 25 km/h cuesta hasta 1.500 € (infracción de 5.ª clase)."
       }
     },
     {
@@ -144,7 +144,7 @@
     },
     {
       "offense": { "de": "Scooter schneller als 25 km/h (entdrosselt)", "en": "Scooter faster than 25 km/h (derestricted)", "fr": "Trottinette dépassant 25 km/h (débridée)", "it": "Monopattino oltre 25 km/h (sbloccato)", "es": "Patinete superior a 25 km/h (deslimitado)" },
-      "amount": "1.500 €",
+      "amount": "max. 1.500 €",
       "notes": { "de": "Ordnungswidrigkeit 5. Klasse", "en": "5th-class offence", "fr": "Contravention de 5e classe", "it": "Illecito di 5a classe", "es": "Infracción de 5.ª clase" }
     },
     {

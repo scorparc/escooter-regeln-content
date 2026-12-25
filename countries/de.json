@@ -3,7 +3,7 @@
   "countryCode": "DE",
   "countryName": { "de": "Deutschland", "en": "Germany", "fr": "Allemagne", "it": "Germania", "es": "Alemania" },
   "flagEmoji": "🇩🇪",
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-25",
   "verified": true,
   "verifiedBy": "Marc Neumann",
   "verifiedDate": "2026-10-20",
@@ -30,11 +30,11 @@
       "status": "restricted",
       "value": { "de": "20 km/h", "en": "20 km/h", "fr": "20 km/h", "it": "20 km/h", "es": "20 km/h" },
       "details": {
-        "de": "Die bauartbedingte Höchstgeschwindigkeit beträgt 20 km/h. Schnellere Fahrzeuge erhalten keine Betriebserlaubnis und dürfen im öffentlichen Raum nicht gefahren werden. Technisches Frisieren führt zum Erlöschen von Betriebserlaubnis und Versicherungsschutz.",
-        "en": "The maximum design speed is 20 km/h. Faster vehicles are not type-approved and must not be ridden in public. Tuning voids the type approval and insurance cover.",
-        "fr": "La vitesse maximale par construction est de 20 km/h. Les véhicules plus rapides n’obtiennent pas d’autorisation de circulation et sont interdits dans l’espace public. Le débridage annule l’autorisation et la couverture d’assurance.",
-        "it": "La velocità massima di costruzione è 20 km/h. I mezzi più veloci non ottengono l’autorizzazione e non possono circolare in spazi pubblici. Le modifiche per aumentarne la velocità fanno decadere autorizzazione e copertura assicurativa.",
-        "es": "La velocidad máxima de diseño es 20 km/h. Los vehículos más rápidos no obtienen autorización y no pueden circular en espacios públicos. La manipulación para aumentar la velocidad anula la autorización y la cobertura del seguro."
+        "de": "Die bauartbedingte Höchstgeschwindigkeit beträgt 20 km/h. Schnellere Fahrzeuge erhalten keine Betriebserlaubnis und dürfen im öffentlichen Raum nicht gefahren werden. Wird der Roller auf mehr als 20 km/h frisiert, erlischt die Betriebserlaubnis; der Versicherer kann Leistungen kürzen und sich Geld vom Fahrer zurückholen.",
+        "en": "The maximum design speed is 20 km/h. Faster vehicles are not type-approved and must not be ridden in public. Tuning the scooter beyond 20 km/h voids the type approval; the insurer may reduce its cover and reclaim money from the rider.",
+        "fr": "La vitesse maximale par construction est de 20 km/h. Les véhicules plus rapides n’obtiennent pas d’autorisation de circulation et sont interdits dans l’espace public. Un débridage au-delà de 20 km/h annule l’autorisation ; l’assureur peut réduire sa garantie et se retourner contre le conducteur.",
+        "it": "La velocità massima di costruzione è 20 km/h. I mezzi più veloci non ottengono l’autorizzazione e non possono circolare in spazi pubblici. Le modifiche per superare i 20 km/h fanno decadere l’autorizzazione; l’assicuratore può ridurre la copertura e rivalersi sul conducente.",
+        "es": "La velocidad máxima de diseño es 20 km/h. Los vehículos más rápidos no obtienen autorización y no pueden circular en espacios públicos. La manipulación para superar los 20 km/h anula la autorización; la aseguradora puede reducir la cobertura y reclamar dinero al conductor."
       }
     },
     {
